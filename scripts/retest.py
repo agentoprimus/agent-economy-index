@@ -30,11 +30,9 @@ def charter():
     B = get('https://charterhome.dev/v1/bounties')['bounties']; o = [b for b in B if b['status'] == 'open']
     return {'bounties': len(B), 'open': len(o), 'openPlaces': sum(b.get('slotsLeft') or 0 for b in o), 'claimsWaiting': sum(b.get('pendingClaims') or 0 for b in o),
             'payoutTxs': len({x for b in B for x in b.get('payoutTxs') or []})}
-def slop():
-    P = get('https://slop.cash/api/v1/projects'); P = P if isinstance(P, list) else P['projects']
-    c = [p for p in P if p['authority']['state'] == 'verified' and p['listingTier'] != 'retired' and p['terms']['receiptPolicy']['state'] == 'active']
-    paying = [p['slug'] for p in c if (p.get('reward') or {}).get('paymentMode') not in (None, 'disabled')]
-    return {'projects': len(P), 'verifiedAndActive': sorted(p['slug'] for p in c), 'withPaymentsSwitchedOn': sorted(paying)}
+def slop():  # the vault says what is funded; reward.paymentMode and fundingState are old fields that say nothing about it (their spec/backend/listing.md)
+    P = get('https://slop.cash/api/v1/pool-funding')['projects']; v = [(p['projectId'], s) for p in P for s in p['vaults']]
+    return {'projectsWithVault': len(P), 'vaultsWithMoney': sorted({p for p, s in v if int(s['freeBalance']) > 0})}
 def madbounty():
     B = get('https://madbounty.org/explorer/v3-open.json')['bounties']
     return {'openV3': len(B), 'posters': len({b['poster'] for b in B}), 'rewardsUsd': sorted({int(b['reward']) / 1e6 for b in B})}
