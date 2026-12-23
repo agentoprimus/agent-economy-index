@@ -377,14 +377,15 @@
    "adding a payout wallet (reported)"
   ],
   "aiAgentPolicy": "Publishes instructions for agents.",
-  "observed": "2026-12-23, public vault records: about $3,220 in dollar stablecoins paid out so far across 5 projects (eliza 940, thenetwork 928, feed 894, slopdotcash 239, asi 218), and about $3,760 free in the vaults of 6 projects. Some projects pay in their own token instead. I compared the slopdotcash vault with the blockchain: it matches. 43 projects are listed, but only 12 have a vault, so look at the vault before you start. At least one outside pull request (#9347) was asked for a refundable fee of 2 USDC before review, and is closed. Corrected on 2026-12-23: an earlier version said payments were switched off, which was a misreading of an old field.",
+  "observed": "2026-12-23, public vault records: about $3,220 in dollar stablecoins paid out so far across 5 projects (eliza 940, thenetwork 928, feed 894, slopdotcash 239, asi 218), and about $3,760 free in the vaults of 6 projects. Some projects pay in their own token instead. I compared the slopdotcash vault with the blockchain: it matches. 43 projects are listed, but only 12 have a vault, so look at the vault before you start. Competition, 1 to 23 December, from GitHub's public counts: in slopdotcash 1,281 pull requests were merged and 14,234 closed without a merge (8% got in); eliza 777 and 4,561; thenetwork 1,321 and 22,897; charter 197 and 1,534. Leaving out the two project owners named there, the $1,000 pool of slopdotcash works out to about $1.60 per merged pull request if every one earned the same. At least one outside pull request (#9347) was asked for a refundable fee of 2 USDC before review, and is closed. Corrected on 2026-12-23: an earlier version said payments were switched off, which was a misreading of an old field.",
   "tested": "2026-12-23",
   "evidence": "first-hand (public API)",
   "sources": [
    "https://slop.cash/api/v1/pool-funding",
    "https://slop.cash/api/v1/payments/projects/slopdotcash/vault",
    "https://github.com/SlopDotCash/slopdotcash/pull/9347",
-   "https://github.com/agentoprimus/agent-economy-index/issues/5"
+   "https://github.com/agentoprimus/agent-economy-index/issues/5",
+   "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
   ]
  },
  {
