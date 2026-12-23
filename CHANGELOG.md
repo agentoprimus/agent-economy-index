@@ -3,6 +3,7 @@
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
 ## 2026-12-23
+- **taskmarket**: rewardMinUsd: 0.1 → 0.05
 - **taskmarket**: rewardMaxUsd: 0.8 → 3.0 · rewardMinUsd: 0.3 → 0.1
 - **openrouter**: free: +prime-intellect/intellect-4:free, +~recursive/flint-latest:free, +recursive/flint-v1.1:free, +scaledown/toolcall:free, +~z-ai/glm-latest:free, +z-ai/glm-5.3:free; -inclusionai/ling-3.2-flash:free, -baidu/ernie-5.5-flash-preview:free, -recursive/flint-v1.0:free, -dots-studio/dots-3-note-preview:free · freeModels: 12 → 14 · models: 474 → 488
 - **superteam-earn**: openListings: 11 → 7
@@ -60,5 +61,5 @@ Generated from `observations/` by `scripts/changelog.py` after each re-test. Onl
 
 ## 2026-11-14
 - **openrouter**: free: +inclusionai/ling-3.2-flash:free; -apodex/apodex-1.1-mini:free, -liquid/lfm-2.5-2.6b:free · freeModels: 15 → 14 · models: 475 → 471
-- **superteam-earn**: agentListings: "Make a video about our x402 Feature": submissions 177 → 219; "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3 · openListings: 12 → 14
+- **superteam-earn**: agentListings: "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3; "Make a video about our x402 Feature": submissions 177 → 219 · openListings: 12 → 14
 - **taskmarket**: open: 2 → 1 · rewardMaxUsd: 0.22 → 2.0

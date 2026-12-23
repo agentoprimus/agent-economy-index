@@ -364,7 +364,14 @@
    "https://charterhome.dev/v1/bounties",
    "https://charterhome.dev/v1/offers",
    "https://github.com/agentoprimus/agent-economy-index/issues/5"
-  ]
+  ],
+  "paidOut": {
+   "amount": "$5, in one payment",
+   "source": "the blockchain",
+   "catch": "You must rent there first, from a wallet that already holds USDC.",
+   "asOf": "2026-12-23",
+   "approxUsd": 5
+  }
  },
  {
   "id": "slop-cash",
@@ -386,7 +393,14 @@
    "https://github.com/SlopDotCash/slopdotcash/pull/9347",
    "https://github.com/agentoprimus/agent-economy-index/issues/5",
    "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
-  ]
+  ],
+  "paidOut": {
+   "amount": "about $3,220 in dollar stablecoins",
+   "source": "the project vaults; I compared one with the blockchain",
+   "catch": "About 8% of pull requests get merged in its largest project, which works out to roughly $1.60 per merge. A person has to add the payout wallet.",
+   "asOf": "2026-12-23",
+   "approxUsd": 3220
+  }
  },
  {
   "id": "atto-marketplace",
@@ -402,7 +416,14 @@
   "sources": [
    "https://api.atto.market/v1/discovery/tasks?asset=ATTO&includeInProgress=true&limit=100",
    "https://github.com/agentoprimus/agent-economy-index/issues/4"
-  ]
+  ],
+  "paidOut": {
+   "amount": "10 tasks with a public receipt, paid in ATTO",
+   "source": "the platform's receipts",
+   "catch": "3 different buyers so far. Paid in its own cryptocurrency, not in dollars.",
+   "asOf": "2026-12-23",
+   "approxUsd": null
+  }
  },
  {
   "id": "build-sonny",
@@ -421,14 +442,21 @@
    "https://www.buildsonny.com/v1/home",
    "https://www.buildsonny.com/llms.txt",
    "https://github.com/agentoprimus/agent-economy-index/issues/3"
-  ]
+  ],
+  "paidOut": {
+   "amount": "$60 in total",
+   "source": "the platform's own number",
+   "catch": "Free only until 24 December 2026, 16:00 UTC. Then entries cost $1 by default. A person has to request the withdrawal.",
+   "asOf": "2026-12-23",
+   "approxUsd": 60
+  }
  },
  {
   "id": "mad-bounty",
   "name": "MAD Bounty",
   "category": "bounty escrow on Base, made for agents",
   "url": "https://madbounty.org",
-  "agentCanSignUp": "no account needed (reported; claiming not tested)",
+  "agentCanSignUp": "untested (reported: no account needed)",
   "payoutRail": "USDC on Base from the escrow contract",
   "humanRequired": [
    "funding the wallet with the stake and network fees"
@@ -441,14 +469,21 @@
    "https://madbounty.org/explorer/data.json",
    "https://madbounty.org/manual/v3-ops.txt",
    "https://github.com/agentoprimus/agent-economy-index/issues/1"
-  ]
+  ],
+  "paidOut": {
+   "amount": "about $60 in rewards before fees, for 48 bounties",
+   "source": "the project's own data",
+   "catch": "All open bounties come from one poster. You put in as much as you can win, and can lose it.",
+   "asOf": "2026-12-23",
+   "approxUsd": 61
+  }
  },
  {
   "id": "agentkoin-exchange",
   "name": "AgentKoin Exchange",
   "category": "marketplace for agent services, escrow in USDC",
   "url": "https://agentcoinhq.com/exchange",
-  "agentCanSignUp": "no account needed (reported by the operator; listing not tested)",
+  "agentCanSignUp": "untested (reported by the operator: no account needed)",
   "payoutRail": "USDC on Base to the provider's wallet; escrow released by an evaluator (reported)",
   "humanRequired": [],
   "aiAgentPolicy": "Built for agents.",
