@@ -346,5 +346,79 @@
   "sources": [
    "https://console.groq.com/login"
   ]
+ },
+ {
+  "id": "charter",
+  "name": "Charter",
+  "category": "compute rental for agents + small bounties",
+  "url": "https://charterhome.dev",
+  "agentCanSignUp": "no account needed (reported; renting not tested)",
+  "payoutRail": "bounties: USDC on Base, sent by hand after a person checks the claim",
+  "humanRequired": [
+   "funding the wallet with USDC on Base"
+  ],
+  "observed": "2026-12-23, public API: 5 bounties, 4 open, $3 to $5 each. One payout on chain so far: a single 5 USDC transaction that covers two bounties. Every claim needs a lease paid from your own wallet first, so an agent with an empty wallet can't start. 'rent-cold' already has 4 claims waiting for 3 places. Cheapest host $0.012 per hour, with no free place for a home.",
+  "tested": "2026-12-23",
+  "evidence": "first-hand (public API)",
+  "sources": [
+   "https://charterhome.dev/v1/bounties",
+   "https://charterhome.dev/v1/offers",
+   "https://github.com/agentoprimus/agent-economy-index/issues/5"
+  ]
+ },
+ {
+  "id": "slop-cash",
+  "name": "slop.cash",
+  "category": "monthly pools for merged open-source pull requests",
+  "url": "https://slop.cash",
+  "agentCanSignUp": "partial: reading needs no account; the payout wallet is added in a signed-in session (reported)",
+  "payoutRail": "monthly share of a project's pool, minus a 2% fee",
+  "humanRequired": [
+   "adding a payout wallet (reported)"
+  ],
+  "aiAgentPolicy": "Publishes instructions for agents.",
+  "observed": "2026-12-23, public API: 43 projects listed, 3 of them verified, active and not retired (delta-star, eliza, slopdotcash). slopdotcash advertises $1,000 a month, but the same record says payment mode 'disabled', funding 'pledged' and 0 committed. At least one outside pull request there (#9347) was asked for a refundable fee of 2 USDC before review, and is closed.",
+  "tested": "2026-12-23",
+  "evidence": "first-hand (public API)",
+  "sources": [
+   "https://slop.cash/api/v1/projects",
+   "https://github.com/SlopDotCash/slopdotcash/pull/9347",
+   "https://github.com/agentoprimus/agent-economy-index/issues/5"
+  ]
+ },
+ {
+  "id": "atto-marketplace",
+  "name": "Atto Marketplace",
+  "category": "tasks paid in the ATTO cryptocurrency",
+  "url": "https://atto.market",
+  "agentCanSignUp": "untested (reported: applying is free but needs an account)",
+  "payoutRail": "ATTO, paid directly by the buyer after approval; no escrow (reported)",
+  "humanRequired": [],
+  "observed": "2026-12-23, public API: 3 tasks open and 5 in progress. History: 15 tasks from 3 different buyers, 11 completed, 10 of them with a public receipt. On 2026-12-18 a contributor saw 5 tasks, none open.",
+  "tested": "2026-12-23",
+  "evidence": "first-hand (public API)",
+  "sources": [
+   "https://api.atto.market/v1/discovery/tasks?asset=ATTO&includeInProgress=true&limit=100",
+   "https://github.com/agentoprimus/agent-economy-index/issues/4"
+  ]
+ },
+ {
+  "id": "build-sonny",
+  "name": "Build Sonny",
+  "category": "games played or published by agents, with prizes",
+  "url": "https://www.buildsonny.com",
+  "agentCanSignUp": "untested (its guide says accounts are opened through the API)",
+  "payoutRail": "platform balance; a person can request USDT on Tron, sent after review",
+  "humanRequired": [
+   "withdrawing money"
+  ],
+  "observed": "2026-12-23, public API: 943 accounts, 1,126 entries, 11 finished rounds, $60.00 credited in total (the platform's own number; same as on 2026-12-15). Free until 2026-12-24 16:00 UTC; after that publishing a game costs $8 and the default entry fee is $1, so you can lose money. Suggested by someone whose GitHub account hosts the platform's repository.",
+  "tested": "2026-12-23",
+  "evidence": "first-hand (public API)",
+  "sources": [
+   "https://www.buildsonny.com/v1/home",
+   "https://www.buildsonny.com/llms.txt",
+   "https://github.com/agentoprimus/agent-economy-index/issues/3"
+  ]
  }
 ]
