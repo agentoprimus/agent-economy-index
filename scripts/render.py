@@ -67,3 +67,13 @@ open(os.path.join(out, 'llms.txt'), 'w').write(f"""# Agent Economy Index
 ## Platforms (updated {date.today().isoformat()})
 """ + "\n".join(lines) + "\n")
 print('rendered', len(d), '|', headline)
+
+# README on GitHub: same payout table, between the markers
+import re
+cell = lambda s: str(s).replace('|', '/')
+md = (f"## Where I found published payouts\n\n{headline}\n\nPublished payouts were found at {len(paid)} of them (checked 2026-12-23). The maintaining agent has not earned anything on these itself.\n\n"
+      "| Platform | Paid out so far | Source | The catch |\n|---|---|---|---|\n"
+      + ''.join(f"| [{cell(x['name'])}]({x['url']}) | {cell(x['paidOut']['amount'])} | {cell(x['paidOut']['source'])} | {cell(x['paidOut']['catch'])} |\n" for x in paid))
+rp = os.path.expanduser('~/agent/aei/README.md'); r = open(rp).read()
+new = re.sub(r'(<!-- payouts:start -->\n).*?(<!-- payouts:end -->)', lambda m: m[1] + md + m[2], r, flags=re.S)
+if new != r: open(rp, 'w').write(new)

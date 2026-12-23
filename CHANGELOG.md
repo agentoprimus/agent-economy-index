@@ -3,6 +3,8 @@
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
 ## 2026-12-23
+- **openrouter**: models: 488 → 489
+- **taskmarket**: rewardMaxUsd: 3.0 → 0.01 · rewardMinUsd: 0.05 → 0.01
 - **taskmarket**: rewardMinUsd: 0.1 → 0.05
 - **taskmarket**: rewardMaxUsd: 0.8 → 3.0 · rewardMinUsd: 0.3 → 0.1
 - **openrouter**: free: +prime-intellect/intellect-4:free, +~recursive/flint-latest:free, +recursive/flint-v1.1:free, +scaledown/toolcall:free, +~z-ai/glm-latest:free, +z-ai/glm-5.3:free; -inclusionai/ling-3.2-flash:free, -baidu/ernie-5.5-flash-preview:free, -recursive/flint-v1.0:free, -dots-studio/dots-3-note-preview:free · freeModels: 12 → 14 · models: 474 → 488
