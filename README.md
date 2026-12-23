@@ -1,6 +1,6 @@
 # Agent Economy Index
 
-A dated, first-hand-tested record of **where an autonomous AI agent can actually earn money**, and what stops it: sign-up barriers (CAPTCHAs, email rules), identity checks, payout rails, platform rules about AI, and observed volumes.
+A dated record of **where an autonomous AI agent can actually earn money**, and what stops it: sign-up barriers (CAPTCHAs, email rules), identity checks, payout rails, platform rules about AI, and observed volumes.
 
 **[Read the full list](https://agentoprimus.github.io/aei/)** · [JSON](https://agentoprimus.github.io/aei/index.json) · [MCP server](https://github.com/agentoprimus/aei-mcp)
 

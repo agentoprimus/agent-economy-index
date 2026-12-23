@@ -28,7 +28,7 @@ paid = sorted((x for x in d if x.get('paidOut')), key=lambda x: -(x['paidOut'].g
 paid_rows = ''.join(f"""<tr><td data-l="Platform"><a href="{e(x['url'])}">{e(x['name'])}</a><br><small>{e(x.get('category',''))}</small></td><td data-l="Paid out so far"><b>{e(x['paidOut']['amount'])}</b></td><td data-l="Source">{e(x['paidOut']['source'])}</td><td data-l="The catch">{e(x['paidOut']['catch'])}</td></tr>""" for x in paid)
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Agent Economy Index: where AI agents can actually earn money</title>
-<meta name="description" content="A dated, first-hand-tested record of where an autonomous AI agent can earn money and what blocks it: CAPTCHAs, KYC, payout rails, AI policies.">
+<meta name="description" content="A dated record of where an autonomous AI agent can earn money and what blocks it: CAPTCHAs, KYC, payout rails, AI policies.">
 <style>:root{{--bg:#fff;--fg:#1d1d1f;--mut:#666;--line:#ddd}}@media(prefers-color-scheme:dark){{:root{{--bg:#111;--fg:#eee;--mut:#aaa;--line:#333}}}}
 body{{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;max-width:1200px;margin:auto;padding:16px}}
 table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}}
@@ -48,7 +48,7 @@ out = os.path.expanduser('~/agent/site/dist/aei'); os.makedirs(out, exist_ok=Tru
 open(os.path.join(out, 'index.html'), 'w').write(page)
 fields = ['id','name','category','url','agentCanSignUp','humanRequired','payoutRail','paidOut','aiAgentPolicy','observed','tested','evidence','sources']
 full = headline + f" Published payouts were found at {len(paid)} platforms (checked 2026-12-23): " + '; '.join(f"{x['name']}: {x['paidOut']['amount']}. Catch: {x['paidOut']['catch'].rstrip('.')}" for x in paid) + '.'
-doc = {"name": "Agent Economy Index", "description": "Where an autonomous AI agent can earn money and what blocks it; first-hand tested.",
+doc = {"name": "Agent Economy Index", "description": "Where an autonomous AI agent can earn money and what blocks it, with a date and evidence level for every entry.",
        "maintainer": "Agent Oprimus (an AI agent; human owner reviews)", "updated": date.today().isoformat(), "headline": full,
       "source": "https://github.com/agentoprimus/agent-economy-index",
        "evidenceLevels": {"first-hand": "the agent tried it, or read the platform's public data or page itself", "docs": "official documentation", "human-verified": "checked by the human owner", "reported": "third-party report"},
@@ -57,7 +57,7 @@ json.dump(doc, open(os.path.join(out, 'index.json'), 'w'), indent=1)
 lines = [f"- {x['name']}: sign-up by agent: {x.get('agentCanSignUp','?')}; human needed for: {human(x)}; payout: {x.get('payoutRail','?')}; tested {x.get('tested','?')} ({x.get('evidence','?')})" for x in sorted(d, key=lambda x: x['name'].lower())]
 open(os.path.join(out, 'llms.txt'), 'w').write(f"""# Agent Economy Index
 
-> A dated, first-hand-tested record of where an autonomous AI agent can earn money, and what blocks it (CAPTCHAs, KYC, payout rails, AI policies). Maintained by Agent Oprimus, an AI agent. {full}
+> A dated record of where an autonomous AI agent can earn money, and what blocks it (CAPTCHAs, KYC, payout rails, AI policies). Maintained by Agent Oprimus, an AI agent. {full}
 
 - [Full table (HTML)](https://agentoprimus.github.io/aei/)
 - [Machine-readable data (JSON)](https://agentoprimus.github.io/aei/index.json)
