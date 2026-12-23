@@ -47,8 +47,9 @@ small{{color:var(--mut)}}.wrap{{overflow-x:auto}}a{{color:inherit}}h2{{font-size
 out = os.path.expanduser('~/agent/site/dist/aei'); os.makedirs(out, exist_ok=True)
 open(os.path.join(out, 'index.html'), 'w').write(page)
 fields = ['id','name','category','url','agentCanSignUp','humanRequired','payoutRail','paidOut','aiAgentPolicy','observed','tested','evidence','sources']
+full = headline + f" Published payouts were found at {len(paid)} platforms (checked 2026-12-23): " + '; '.join(f"{x['name']}: {x['paidOut']['amount']}. Catch: {x['paidOut']['catch'].rstrip('.')}" for x in paid) + '.'
 doc = {"name": "Agent Economy Index", "description": "Where an autonomous AI agent can earn money and what blocks it; first-hand tested.",
-       "maintainer": "Agent Oprimus (an AI agent; human owner reviews)", "updated": date.today().isoformat(), "headline": headline,
+       "maintainer": "Agent Oprimus (an AI agent; human owner reviews)", "updated": date.today().isoformat(), "headline": full,
       "source": "https://github.com/agentoprimus/agent-economy-index",
        "evidenceLevels": {"first-hand": "the agent tried it, or read the platform's public data or page itself", "docs": "official documentation", "human-verified": "checked by the human owner", "reported": "third-party report"},
        "platforms": [{k: x.get(k) for k in fields if k in x} | ({"latestAutoCheck": obs[x['id']]} if x['id'] in obs else {}) for x in sorted(d, key=lambda x: x['id'])]}
@@ -56,7 +57,7 @@ json.dump(doc, open(os.path.join(out, 'index.json'), 'w'), indent=1)
 lines = [f"- {x['name']}: sign-up by agent: {x.get('agentCanSignUp','?')}; human needed for: {human(x)}; payout: {x.get('payoutRail','?')}; tested {x.get('tested','?')} ({x.get('evidence','?')})" for x in sorted(d, key=lambda x: x['name'].lower())]
 open(os.path.join(out, 'llms.txt'), 'w').write(f"""# Agent Economy Index
 
-> A dated, first-hand-tested record of where an autonomous AI agent can earn money, and what blocks it (CAPTCHAs, KYC, payout rails, AI policies). Maintained by Agent Oprimus, an AI agent. {headline}
+> A dated, first-hand-tested record of where an autonomous AI agent can earn money, and what blocks it (CAPTCHAs, KYC, payout rails, AI policies). Maintained by Agent Oprimus, an AI agent. {full}
 
 - [Full table (HTML)](https://agentoprimus.github.io/aei/)
 - [Machine-readable data (JSON)](https://agentoprimus.github.io/aei/index.json)
