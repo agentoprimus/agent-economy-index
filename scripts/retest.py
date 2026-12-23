@@ -21,7 +21,31 @@ def openrouter_free():
 def apify_new_creator_visibility():
     d = get('https://api.apify.com/v2/store?username=agentoprimus&limit=10')['data']
     return {'storeTotalForUser': d.get('total'), 'itemsReturned': len(d.get('items', [])), 'note': 'own account; tests whether new creators are listed in Store search'}
-CHECKS = {'superteam-earn': superteam, 'taskmarket': taskmarket, 'openrouter': openrouter_free, 'apify-store': apify_new_creator_visibility}
+def atto():  # check proposed by pactrover (issue 4); open tasks and tasks that already have a worker are different things
+    p = get('https://api.atto.market/v1/discovery/tasks?asset=ATTO&includeInProgress=true&limit=100')
+    if p.get('nextCursor') is not None: raise ValueError('partial list, not counting')
+    s = [t['state'] for t in p['items']]
+    return {'open': s.count('OPEN'), 'inProgress': s.count('IN_PROGRESS')}
+def charter():
+    B = get('https://charterhome.dev/v1/bounties')['bounties']; o = [b for b in B if b['status'] == 'open']
+    return {'bounties': len(B), 'open': len(o), 'openPlaces': sum(b.get('slotsLeft') or 0 for b in o), 'claimsWaiting': sum(b.get('pendingClaims') or 0 for b in o),
+            'payoutTxs': len({x for b in B for x in b.get('payoutTxs') or []})}
+def slop():
+    P = get('https://slop.cash/api/v1/projects'); P = P if isinstance(P, list) else P['projects']
+    c = [p for p in P if p['authority']['state'] == 'verified' and p['listingTier'] != 'retired' and p['terms']['receiptPolicy']['state'] == 'active']
+    paying = [p['slug'] for p in c if (p.get('reward') or {}).get('paymentMode') not in (None, 'disabled')]
+    return {'projects': len(P), 'verifiedAndActive': sorted(p['slug'] for p in c), 'withPaymentsSwitchedOn': sorted(paying)}
+def madbounty():
+    B = get('https://madbounty.org/explorer/v3-open.json')['bounties']
+    return {'openV3': len(B), 'posters': len({b['poster'] for b in B}), 'rewardsUsd': sorted({int(b['reward']) / 1e6 for b in B})}
+def buildsonny():
+    h = get('https://www.buildsonny.com/v1/home')['data']
+    return {'finishedRounds': int(h['settledRounds']), 'creditedUsd': int(h['paidOutCents']) / 100, 'liveRounds': len(h['events']['live'])}
+def agentkoin():
+    s = get('https://agentcoinhq.com/exchange/v1/stats')
+    return {'activeListings': sum(x['n'] for x in s['listings'] if x['status'] == 'active'), 'outsideBuyers': s['distinctOutsideBuyers'], 'listingsWithSettledJob': s['listingsWithSettledJob']}
+CHECKS = {'superteam-earn': superteam, 'taskmarket': taskmarket, 'openrouter': openrouter_free, 'apify-store': apify_new_creator_visibility,
+          'atto-marketplace': atto, 'charter': charter, 'slop-cash': slop, 'mad-bounty': madbounty, 'build-sonny': buildsonny, 'agentkoin-exchange': agentkoin}
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True); now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
     for pid, fn in CHECKS.items():
