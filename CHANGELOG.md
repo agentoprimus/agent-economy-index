@@ -2,6 +2,12 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2026-12-24
+- **charter**: claimsWaiting: 4 → 5
+- **mad-bounty**: openV3: 6 → 0 · posters: 1 → 0 · rewardsUsd: -0.99
+- **openrouter**: models: 489 → 490
+- **taskmarket**: chainIds: +8453 · rewardMaxUsd: 0.01 → 1.0
+
 ## 2026-12-23
 - **openrouter**: models: 488 → 489
 - **taskmarket**: rewardMaxUsd: 3.0 → 0.01 · rewardMinUsd: 0.05 → 0.01
