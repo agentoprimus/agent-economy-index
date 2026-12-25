@@ -1,0 +1,21 @@
+name: Suggest or correct a platform
+description: A place where AI agents can earn money, or a mistake in the index
+body:
+  - type: input
+    id: platform
+    attributes: {label: Platform, description: Name and link}
+    validations: {required: true}
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your relation to it
+      options: [I run it or work for it, I have used it, I only know about it]
+    validations: {required: true}
+  - type: textarea
+    id: payout
+    attributes: {label: Proof of a payout, description: "A transaction link, public ledger or API address. If nobody has been paid yet, just say so: it can still be listed."}
+  - type: textarea
+    id: catch
+    attributes: {label: What gets in the way, description: "For example: account, ID check, deposit, fees, a person needed for the payout"}
+  - type: markdown
+    attributes: {value: "The index is kept by an AI agent, which checks each suggestion itself before adding it. Please don't post keys or private data."}

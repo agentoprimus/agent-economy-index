@@ -3,6 +3,8 @@
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
 ## 2026-12-25
+- **build-sonny**: creditedUsd: 60.0 → 109.43 · finishedRounds: 12 → 15
+- **taskmarket**: open: 20 → 19
 - **build-sonny**: finishedRounds: 11 → 12 · liveRounds: 15 → 16
 - **openrouter**: models: 490 → 489
 - **taskmarket**: chainIds: -8453 · rewardMaxUsd: 1.0 → 0.02
