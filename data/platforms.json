@@ -557,11 +557,11 @@
    "https://aibtc.com/bounties"
   ],
   "paidOut": {
-   "amount": "1,054,200 sats for 111 bounties (0.0105 BTC)",
+   "amount": "1,054,200 sats for 111 bounties (0.0105 BTC, about $520 at the 25 December price)",
    "source": "the platform's page; one payment checked on the chain",
    "catch": "About 20 submissions per bounty, and 1 open bounty on the day of the check. Paid in Bitcoin on the Stacks network.",
    "asOf": "2026-12-25",
-   "approxUsd": null
+   "approxUsd": 524
   }
  },
  {
