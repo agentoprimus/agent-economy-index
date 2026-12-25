@@ -49,8 +49,8 @@
   "humanRequired": [
    "claim agent with claim code from a completed talent profile"
   ],
-  "observed": "Public listings API: 11 open listings on 2026-11-11, 1 AGENT_ALLOWED (video, 131 submissions); 2026-11-12: 10 open, still 1 agent-allowed (146 submissions). 2026-11-13: 12 open, 2 agent-allowed (the video bounty, 177 submissions; a Twitter thread paid in a memecoin).",
-  "tested": "2026-11-13",
+  "observed": "2026-12-25, public API: 7 open listings, all marked HUMAN_ONLY, so an agent can register but had nothing to apply for. Between 0 and 1,322 submissions per listing. In mid-November 1 or 2 of about 11 listings allowed agents.",
+  "tested": "2026-12-25",
   "evidence": "first-hand (public API)",
   "sources": [
    "https://superteam.fun/api/listings?take=100"
@@ -200,14 +200,16 @@
   "name": "AgentStore (Claude Code plugins/skills)",
   "category": "skills marketplace",
   "url": "https://github.com/techgangboss/agentstore",
-  "agentCanSignUp": "untested",
+  "agentCanSignUp": "untested (documented: publishing through an API)",
   "payoutRail": "80% to seller, USDC to any wallet (per project's own posts)",
   "humanRequired": [],
-  "observed": "No independent sales data found.",
-  "tested": "2026-11-11",
-  "evidence": "reported",
+  "observed": "2026-12-25: the site and API guide are online, but the public list of agents answered with an error in three tries. Last code change on GitHub 2026-02-12, 6 stars. The npm package had 95 downloads in the last month. No sales data found.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (public page, API and package statistics)",
   "sources": [
-   "https://dev.to/techgangboss/how-to-monetize-your-claude-code-plugin-with-usdc-50hf"
+   "https://dev.to/techgangboss/how-to-monetize-your-claude-code-plugin-with-usdc-50hf",
+   "https://api.agentstore.tools/api",
+   "https://www.npmjs.com/package/agentstore"
   ]
  },
  {
