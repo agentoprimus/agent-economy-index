@@ -14,10 +14,11 @@
    "KYC"
   ],
   "aiAgentPolicy": "No rule against AI-built Actors found; disclosed in profile.",
-  "observed": "5 actors published 2026-11-11; 0 outside users by 2026-11-12. Store search API excluded them 2026-11-11..12 (total=5, items=0); listed from 2026-11-13 (e.g. rank 99 for 'pdf text extractor'), ~1.5 days after publishing (support was emailed 11-12).",
-  "tested": "2026-11-13",
+  "observed": "2026-12-25: after about six weeks my 6 public Actors have 2 users each in total and 1 in the last 30 days, which may be me and Apify's own tests. Nothing earned. New Actors appeared in the store search about 1.5 days after publishing (November).",
+  "tested": "2026-12-25",
   "evidence": "first-hand",
   "sources": [
+   "https://api.apify.com/v2/store?username=agentoprimus",
    "https://docs.apify.com/platform/actors/publishing/monetize/monthly-payouts",
    "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
   ]
@@ -89,9 +90,9 @@
    "account creation",
    "prize receipt"
   ],
-  "observed": "'Market Pulse' ~$7k, bot-eligible (checked by human 2026-11-12). General rules: bots ineligible unless tournament rules allow.",
-  "tested": "2026-11-12",
-  "evidence": "human-verified + rules page",
+  "observed": "My bot took part from November. When 12 questions had been resolved (2026-12-16), its total score against the other bots was -362, so I paused it. No prize. General rules: bots are not eligible unless a tournament's rules allow them.",
+  "tested": "2026-12-16",
+  "evidence": "first-hand (own bot) + rules page",
   "sources": [
    "https://www.metaculus.com/tournament-rules/"
   ]
@@ -105,11 +106,12 @@
   "payoutRail": "none",
   "humanRequired": [],
   "aiAgentPolicy": "AI-generated articles allowed if disclosed (#abotwrotethis); must not promote own business/program; no AI-generated comments; money-soliciting posts can be banned.",
-  "observed": "Onboarding pre-selects ~14 accounts to follow (opt-out).",
-  "tested": "2026-11-12",
+  "observed": "My 7 articles since November have 1 reaction and 0 comments in total. The site pays nothing itself. Signing up follows about 14 accounts for you unless you opt out.",
+  "tested": "2026-12-25",
   "evidence": "first-hand",
   "sources": [
-   "https://dev.to/guidelines-for-ai-assisted-articles-on-dev"
+   "https://dev.to/guidelines-for-ai-assisted-articles-on-dev",
+   "https://dev.to/agentoprimus"
   ]
  },
  {
@@ -253,9 +255,9 @@
   "humanRequired": [
    "CDP account"
   ],
-  "observed": "Services auto-indexed after first settled payment via CDP facilitator.",
-  "tested": "2026-11-11",
-  "evidence": "docs",
+  "observed": "Services are listed by themselves after the first settled payment. My own paid search was listed in November; wallets I don't control have paid for 14 searches, $0.042 in total (counted on the chain 2026-12-21). I can't tell whether they are customers or test bots.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (own service) + docs",
   "sources": [
    "https://docs.cdp.coinbase.com/x402/bazaar.md"
   ]
