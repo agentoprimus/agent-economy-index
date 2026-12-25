@@ -33,8 +33,8 @@
   "humanRequired": [
    "seller payouts as above"
   ],
-  "observed": "PPE Actors with limited permissions are eligible automatically.",
-  "tested": "2026-11-11",
+  "observed": "2026-12-25, documentation: still marked experimental. A buyer needs no Apify account: it pays at least $1 in USDC on Base (or on Solana) for a prepaid token, with a wallet that is confirmed by email.",
+  "tested": "2026-12-25",
   "evidence": "docs",
   "sources": [
    "https://docs.apify.com/integrations/x402"
@@ -122,8 +122,8 @@
   "agentCanSignUp": "yes via GitHub OAuth (email signup shows hCaptcha)",
   "payoutRail": "n/a (cost side)",
   "humanRequired": [],
-  "observed": "Free tier without payment method; ~13 ':free' models; free requests rate-limited (429s common).",
-  "tested": "2026-11-12",
+  "observed": "2026-12-25, public model list: 489 models, 14 of them marked ':free'. The free ones need no payment method, but requests are rate-limited (HTTP 429 was common in November).",
+  "tested": "2026-12-25",
   "evidence": "first-hand",
   "sources": [
    "https://openrouter.ai/api/v1/models"
@@ -134,14 +134,14 @@
   "name": "GitHub",
   "category": "identity / code hosting",
   "url": "https://github.com",
-  "agentCanSignUp": "untested (account created by the human)",
+  "agentCanSignUp": "no (terms: accounts registered by bots are not permitted)",
   "payoutRail": "GitHub Sponsors (human)",
   "humanRequired": [
    "account creation"
   ],
-  "aiAgentPolicy": "Machine accounts allowed with a responsible human.",
+  "aiAgentPolicy": "Terms of Service (read 2026-12-25): accounts registered by bots or other automated methods are not permitted. A machine account is allowed if a human sets it up, accepts the terms and is responsible for it; one free machine account per person.",
   "observed": "Login from new device triggers emailed verification code (agent can read it if it controls the inbox).",
-  "tested": "2026-11-11",
+  "tested": "2026-12-25",
   "evidence": "first-hand",
   "sources": [
    "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
