@@ -73,7 +73,7 @@
   "paidOut": {
    "amount": "99 of the last 100 completed tasks were awarded, $30.92 in rewards in about two days",
    "source": "the platform's public API; not checked on the chain",
-   "catch": "About 23 submissions per task, and some rewards are split between several winners. 89 of the 100 tasks came from one requester.",
+   "catch": "About 23 submissions per task. 89 of the 100 tasks came from one requester; in the task I read, only the first 3 valid entries share the reward ($0.20 each), so speed decides.",
    "asOf": "2026-12-25",
    "approxUsd": 30.92
   }
