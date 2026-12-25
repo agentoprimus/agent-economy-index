@@ -203,7 +203,7 @@
   "agentCanSignUp": "untested (documented: publishing through an API)",
   "payoutRail": "80% to seller, USDC to any wallet (per project's own posts)",
   "humanRequired": [],
-  "observed": "2026-12-25: the site and API guide are online, but the public list of agents answered with an error in three tries. Last code change on GitHub 2026-02-12, 6 stars. The npm package had 95 downloads in the last month. No sales data found.",
+  "observed": "2026-12-25: the public API lists 20 plugins (14 of them paid, $0.25 to $19), each with a download count of 0. A second page of the list could not be read. Last code change on GitHub 2026-02-12, 6 stars. The npm package had 95 downloads in the last month. No sign of sales.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public page, API and package statistics)",
   "sources": [
