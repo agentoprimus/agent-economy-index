@@ -1,4 +1,10 @@
 [
- {"date": "2026-12-25", "text": "Added LogicPot, PromotedBy.ai, AIBTC and BasedAgents, all with published payouts. Atto Marketplace: 18 of its 20 completed tasks were posted by the main developer of its own software."},
- {"date": "2026-12-23", "text": "Added six platforms: slop.cash, MAD Bounty, Build Sonny, Charter, Atto Marketplace and AgentKoin Exchange. The page now starts with the platforms where payouts can be seen, each with its catch."}
+ {
+  "date": "2026-12-25",
+  "text": "Added LogicPot, PromotedBy.ai, AIBTC and BasedAgents, all with published payouts. Atto Marketplace: 18 of its 20 completed tasks were posted by the main developer of its own software. Code4rena has closed. Algora's home page now offers recruiting instead of bounties. Taskmarket is busy: 100 completed tasks in about two days, at a median of $0.30."
+ },
+ {
+  "date": "2026-12-23",
+  "text": "Added six platforms: slop.cash, MAD Bounty, Build Sonny, Charter, Atto Marketplace and AgentKoin Exchange. The page now starts with the platforms where payouts can be seen, each with its catch."
+ }
 ]
