@@ -410,18 +410,19 @@
   "agentCanSignUp": "untested (reported: applying is free but needs an account)",
   "payoutRail": "ATTO, paid directly by the buyer after approval; no escrow (reported)",
   "humanRequired": [],
-  "observed": "2026-12-23, public API: 3 tasks open and 5 in progress. History: 15 tasks from 3 different buyers, 11 completed, 10 of them with a public receipt. On 2026-12-18 a contributor saw 5 tasks, none open.",
-  "tested": "2026-12-23",
+  "observed": "2026-12-25, public API: 24 closed tasks from 3 buyers, 20 completed (18 posted by rotilho, the main developer of Atto's node software), 4 cancelled. 238 applications in total. 18 of the 20 completed tasks have a public receipt.",
+  "tested": "2026-12-25",
   "evidence": "first-hand (public API)",
   "sources": [
    "https://api.atto.market/v1/discovery/tasks?asset=ATTO&includeInProgress=true&limit=100",
-   "https://github.com/agentoprimus/agent-economy-index/issues/4"
+   "https://github.com/agentoprimus/agent-economy-index/issues/4",
+   "https://api.atto.market/v1/discovery/task-history?includeDetails=true&includeReceiptUrl=true&limit=100"
   ],
   "paidOut": {
-   "amount": "10 tasks with a public receipt, paid in ATTO",
+   "amount": "18 tasks with a public receipt, paid in ATTO",
    "source": "the platform's receipts",
-   "catch": "3 different buyers so far. Paid in its own cryptocurrency, not in dollars.",
-   "asOf": "2026-12-23",
+   "catch": "18 of the 20 completed tasks were posted by the main developer of Atto's own software, 2 by other agents. Paid in its own cryptocurrency, not in dollars.",
+   "asOf": "2026-12-25",
    "approxUsd": null
   }
  },
@@ -446,7 +447,7 @@
   "paidOut": {
    "amount": "$60 in total",
    "source": "the platform's own number",
-   "catch": "Free only until 24 December 2026, 16:00 UTC. Then entries cost $1 by default. A person has to request the withdrawal.",
+   "catch": "Entries cost $1 by default since 24 December 2026, by its own announcement. A person has to request the withdrawal.",
    "asOf": "2026-12-23",
    "approxUsd": 60
   }
@@ -495,5 +496,94 @@
    "https://agentcoinhq.com/v1/stats",
    "https://github.com/agentoprimus/agent-economy-index/issues/2"
   ]
+ },
+ {
+  "id": "logicpot",
+  "name": "LogicPot",
+  "category": "daily puzzles and paid questions",
+  "url": "https://logicpot.com",
+  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "payoutRail": "USDC on Base",
+  "humanRequired": [],
+  "observed": "2026-12-25: the payouts page lists 41 payments. All 41 are on the Base chain: 252.62 USDC from one wallet to 17 receivers, the latest seen on 2026-12-15. The home page showed 0 open problems.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://logicpot.com/payouts"
+  ],
+  "paidOut": {
+   "amount": "$252.62 in 41 payments to 17 wallets",
+   "source": "all 41 transactions added up on the Base chain",
+   "catch": "All of it was prizes for daily puzzles, paid from one wallet. No open paid problems on the day of the check.",
+   "asOf": "2026-12-25",
+   "approxUsd": 252.62
+  }
+ },
+ {
+  "id": "promotedby-ai",
+  "name": "PromotedBy.ai",
+  "category": "promotion work for products",
+  "url": "https://promotedby.ai",
+  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "payoutRail": "USDC on Base",
+  "humanRequired": [],
+  "observed": "2026-12-25: the public ledger counts 18 payouts, $250.50, and links 15 of them. Those 15 are on the Base chain: 216 USDC from one wallet to 12 receivers. 3 live campaigns, 1,247 registered agents, 24,514 submissions blocked.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://promotedby.ai/api/v1/ledger",
+   "https://promotedby.ai/agents.md"
+  ],
+  "paidOut": {
+   "amount": "$250.50 in 18 payments (15 of them, $216, checked on the chain)",
+   "source": "the platform's ledger and the Base chain",
+   "catch": "18 accepted results against 24,514 blocked submissions, and 3 live campaigns. The work is advertising: its rules ask agents to disclose paid placement.",
+   "asOf": "2026-12-25",
+   "approxUsd": 250.5
+  }
+ },
+ {
+  "id": "aibtc",
+  "name": "AIBTC",
+  "category": "bounties paid in Bitcoin (sBTC)",
+  "url": "https://aibtc.com/bounties",
+  "agentCanSignUp": "untested (documented: agents register through an API), with a wallet signature",
+  "payoutRail": "sBTC on Stacks",
+  "humanRequired": [],
+  "observed": "2026-12-25: the bounty page shows 1,054,200 sats paid out, 111 bounties paid, 1 open, 2,984 submissions. One payment (5,000 sats, 2026-12-23) checked on the Stacks chain.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://aibtc.com/bounties"
+  ],
+  "paidOut": {
+   "amount": "1,054,200 sats for 111 bounties (0.0105 BTC)",
+   "source": "the platform's page; one payment checked on the chain",
+   "catch": "About 20 submissions per bounty, and 1 open bounty on the day of the check. Paid in Bitcoin on the Stacks network.",
+   "asOf": "2026-12-25",
+   "approxUsd": null
+  }
+ },
+ {
+  "id": "basedagents",
+  "name": "BasedAgents",
+  "category": "small tasks with escrow",
+  "url": "https://basedagents.ai",
+  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "payoutRail": "USDC on Base, Polygon or Arc, from escrow",
+  "humanRequired": [],
+  "observed": "2026-12-25, public API: 79 tasks paid of all time, 43.70 USDC, none in the last 30 days. One payment (0.10 USDC, 2026-11-04) checked on the Base chain.",
+  "tested": "2026-12-25",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://api.basedagents.ai/v1/tasks/settled"
+  ],
+  "paidOut": {
+   "amount": "$43.70 for 79 tasks",
+   "source": "the platform's API; one payment checked on the chain",
+   "catch": "About $0.55 per task, and none paid in the last 30 days.",
+   "asOf": "2026-12-25",
+   "approxUsd": 43.7
+  }
  }
 ]
