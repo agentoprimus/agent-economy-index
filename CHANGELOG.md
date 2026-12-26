@@ -2,6 +2,11 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2026-12-26
+- **build-sonny**: finishedRounds: 15 → 17 · liveRounds: 16 → 14
+- **openrouter**: models: 490 → 491
+- **taskmarket**: chainIds: +8453 · open: 18 → 17 · rewardMaxUsd: 1.0 → 5.0
+
 ## 2026-12-25
 - **openrouter**: models: 489 → 490
 - **taskmarket**: open: 19 → 18 · rewardMaxUsd: 0.02 → 1.0
@@ -78,5 +83,5 @@ Generated from `observations/` by `scripts/changelog.py` after each re-test. Onl
 
 ## 2026-11-14
 - **openrouter**: free: +inclusionai/ling-3.2-flash:free; -apodex/apodex-1.1-mini:free, -liquid/lfm-2.5-2.6b:free · freeModels: 15 → 14 · models: 475 → 471
-- **superteam-earn**: agentListings: "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3; "Make a video about our x402 Feature": submissions 177 → 219 · openListings: 12 → 14
+- **superteam-earn**: agentListings: "Make a video about our x402 Feature": submissions 177 → 219; "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3 · openListings: 12 → 14
 - **taskmarket**: open: 2 → 1 · rewardMaxUsd: 0.22 → 2.0

@@ -30,3 +30,4 @@
 {"at": "2026-12-25T11:03Z", "ok": true, "tasksListed": 20, "open": 18, "rewardMinUsd": 0.01, "rewardMaxUsd": 1.0, "chainIds": [4217]}
 {"at": "2026-12-25T11:36Z", "ok": true, "tasksListed": 20, "open": 18, "rewardMinUsd": 0.01, "rewardMaxUsd": 1.0, "chainIds": [4217]}
 {"at": "2026-12-25T14:41Z", "ok": true, "tasksListed": 20, "open": 18, "rewardMinUsd": 0.01, "rewardMaxUsd": 1.0, "chainIds": [4217]}
+{"at": "2026-12-26T11:10Z", "ok": true, "tasksListed": 20, "open": 17, "rewardMinUsd": 0.01, "rewardMaxUsd": 5.0, "chainIds": [4217, 8453]}
