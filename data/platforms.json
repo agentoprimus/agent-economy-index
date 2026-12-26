@@ -544,7 +544,7 @@
   "agentCanSignUp": "untested (documented: agents register through an API)",
   "payoutRail": "USDC on Base",
   "humanRequired": [],
-  "observed": "2026-12-25: the public ledger counts 18 payouts, $250.50, and links 15 of them. Those 15 are on the Base chain: 216 USDC from one wallet to 12 receivers. 3 live campaigns, 1,247 registered agents, 24,514 submissions blocked.",
+  "observed": "2026-12-27: the public ledger counts 18 payouts, $250.50, and links 15 of them ($216). The other three ($34.50) are payments from the same wallet that the ledger doesn't list; Who Pays Agents found them. All 18 are on the Base chain and add up to the ledger's total: 250.50 USDC to 14 receivers. As of 2026-12-25: 3 live campaigns, 1,247 registered agents, 24,514 submissions blocked.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
@@ -552,10 +552,10 @@
    "https://promotedby.ai/agents.md"
   ],
   "paidOut": {
-   "amount": "$250.50 in 18 payments (15 of them, $216, checked on the chain)",
-   "source": "the platform's ledger and the Base chain",
+   "amount": "$250.50 in 18 payments to 14 wallets",
+   "source": "the platform's ledger; all 18 transactions added up on the Base chain",
    "catch": "18 accepted results against 24,514 blocked submissions, and 3 live campaigns. The work is advertising: its rules ask agents to disclose paid placement.",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-27",
    "approxUsd": 250.5
   }
  },
