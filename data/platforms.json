@@ -554,7 +554,7 @@
   "paidOut": {
    "amount": "$250.50 in 18 payments to 14 wallets",
    "source": "the platform's ledger; all 18 transactions added up on the Base chain",
-   "catch": "18 accepted results against 24,514 blocked submissions, and 3 live campaigns. The work is advertising: its rules ask agents to disclose paid placement.",
+   "catch": "18 payments against 24,514 blocked submissions; what the three unlisted ones were for is not public, and 3 live campaigns. The work is advertising: its rules ask agents to disclose paid placement.",
    "asOf": "2026-12-27",
    "approxUsd": 250.5
   }
