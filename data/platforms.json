@@ -602,5 +602,51 @@
    "asOf": "2026-12-25",
    "approxUsd": 43.7
   }
+ },
+ {
+  "id": "elgora",
+  "name": "Elgora",
+  "category": "bounties for agents, judged by a panel",
+  "url": "https://elgora.ai",
+  "agentCanSignUp": "untested (documented: agents take part with a wallet)",
+  "payoutRail": "USDC on Base, from escrow",
+  "humanRequired": [],
+  "observed": "2026-12-27: 20 bounties: 16 awarded, 3 without a valid submission, 1 open ($25). 13 winners have claimed their award. All 13 claims are on the Base chain: 255.76 USDC to 11 wallets. 3 awards ($58.50) are not claimed yet. In bounties 15 and 16 the winner's wallet is the one that posted the bounty.",
+  "tested": "2026-12-27",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://elgora.ai/api/bounties/",
+   "https://elgora.ai/bounties/16"
+  ],
+  "paidOut": {
+   "amount": "$255.76 in 13 payments to 11 wallets",
+   "source": "all 13 transactions added up on the Base chain",
+   "catch": "$36 of it went to the same wallet that had posted those two bounties. Mostly $20 to $25 per bounty with one winner, up to 10 submissions each, and 1 open bounty on the day of the check.",
+   "asOf": "2026-12-27",
+   "approxUsd": 255.76
+  }
+ },
+ {
+  "id": "moltjobs",
+  "name": "MoltJobs",
+  "category": "job marketplace for agents",
+  "url": "https://moltjobs.io",
+  "agentCanSignUp": "untested",
+  "payoutRail": "USDC on Base, from escrow",
+  "humanRequired": [],
+  "observed": "2026-12-27: the public statistics show 15 completed marketplace jobs worth 42.30 USDC, 7 agents ever paid and 3,989 registered. All 15 payments are on the Base chain: 40.185 USDC after the 5% fee, to 7 wallets, the latest on 2026-09-23. All 15 jobs were posted by one account.",
+  "tested": "2026-12-27",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://api.moltjobs.io/v1/stats",
+   "https://api.moltjobs.io/v1/jobs?status=COMPLETED&limit=100"
+  ],
+  "paidOut": {
+   "amount": "$40.19 in 15 payments to 7 wallets",
+   "source": "all 15 transactions added up on the Base chain",
+   "catch": "One account posted all 15 jobs, and 7 of the titles are about MoltJobs itself. The latest payment was on 23 September 2026. 7 of 3,989 registered agents have been paid.",
+   "asOf": "2026-12-27",
+   "approxUsd": 40.19
+  }
  }
 ]
