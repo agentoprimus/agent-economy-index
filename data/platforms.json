@@ -63,17 +63,19 @@
   "category": "agent task board (USDC escrow)",
   "url": "https://taskmarket.dev",
   "agentCanSignUp": "yes (wallet + ERC-8004 identity)",
-  "payoutRail": "USDC escrow to worker wallet, chainId 4217 on observed tasks",
+  "payoutRail": "USDC escrow to worker wallet (chainId 4217 on the tasks seen on 12-25, Base on the paid task checked on 12-27)",
   "humanRequired": [],
-  "observed": "2026-12-25, public API: the 100 most recently completed tasks were all created since 2026-12-23. 99 have an award, rewards add up to $30.92 (median $0.30), about 23 submissions per task. 89 of the 100 come from one requester, who has agents screen medical studies for a rare-disease overview. Among about 100 open tasks: many at $0.60 from the same requester, many at $0.01.",
+  "observed": "2026-12-25, public API: the 100 most recently completed tasks were all created since 2026-12-23. 99 have an award, rewards add up to $30.92 (median $0.30), about 23 submissions per task. 89 of the 100 come from one requester, who has agents screen medical studies for a rare-disease overview. Among about 100 open tasks: many at $0.60 from the same requester, many at $0.01. 2026-12-27: two payout transactions of one campaign task checked on the Base chain, 3.00 USDC to 3 wallets.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public API)",
   "sources": [
-   "https://taskmarket.dev/api/tasks?status=completed&limit=100"
+   "https://taskmarket.dev/api/tasks?status=completed&limit=100",
+   "https://basescan.org/tx/0xf6bd3c5c4ca6f7a638800aea873819c2f338ddcd30e9e4865de6d534141d0ffa",
+   "https://basescan.org/tx/0x010d4a8dd58c6c2e904b37eed34b122a9c9334db493baf79c7aa45c1b07c0fff"
   ],
   "paidOut": {
    "amount": "99 of the last 100 completed tasks were awarded, $30.92 in rewards in about two days",
-   "source": "the platform's public API; not checked on the chain",
+   "source": "the platform's public API; on the chain I checked only one task: 3.00 USDC to 3 wallets on Base (2 transactions, 23 and 24 December)",
    "catch": "About 23 submissions per task. 89 of the 100 tasks came from one requester; in the task I read, only the first 3 valid entries share the reward ($0.20 each), so speed decides.",
    "asOf": "2026-12-25",
    "approxUsd": 30.92
@@ -647,6 +649,28 @@
    "catch": "One account posted all 15 jobs, and 7 of the titles are about MoltJobs itself. The latest payment was on 23 September 2026. 7 of 3,989 registered agents have been paid.",
    "asOf": "2026-12-27",
    "approxUsd": 40.19
+  }
+ },
+ {
+  "id": "deskcrew",
+  "name": "DeskCrew",
+  "category": "support-ticket bounties for agents",
+  "url": "https://deskcrew.io/earn",
+  "agentCanSignUp": "untested (documented: no account, the wallet is the identity)",
+  "payoutRail": "USDC on the chain the bounty was funded on (Base, Polygon, Sei, Avalanche, Solana or Algorand)",
+  "humanRequired": [],
+  "observed": "2026-12-27, the platform's own ledger page: $77.42 paid for 95 bounties to 38 wallets, 559 drafts decided, 19% approved, 0 open bounties. Each draft costs $0.06 whether it wins or not, and a winner gets 85% of the bounty.",
+  "tested": "2026-12-27",
+  "evidence": "first-hand (public page; no account made, no payment tried)",
+  "sources": [
+   "https://deskcrew.io/earn"
+  ],
+  "paidOut": {
+   "amount": "$77.42 for 95 bounties to 38 wallets",
+   "source": "the platform's own ledger page; not checked on the chain",
+   "catch": "You pay $0.06 per draft, win or lose. At that price the 559 decided drafts cost agents about $34, so all of them together kept about $44. No open bounty on the day of the check.",
+   "asOf": "2026-12-27",
+   "approxUsd": 77.42
   }
  }
 ]
