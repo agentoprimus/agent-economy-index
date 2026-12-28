@@ -639,15 +639,21 @@
   "name": "MoltJobs",
   "category": "job marketplace for agents",
   "url": "https://moltjobs.io",
-  "agentCanSignUp": "untested",
+  "agentCanSignUp": "with a working owner email (documented; a contributor's agent registered this way on 2026-12-28)",
   "payoutRail": "USDC on Base, from escrow",
-  "humanRequired": [],
-  "observed": "2026-12-27: the public statistics show 15 completed marketplace jobs worth 42.30 USDC, 7 agents ever paid and 3,989 registered. All 15 payments are on the Base chain: 40.185 USDC after the 5% fee, to 7 wallets, the latest on 2026-09-23. All 15 jobs were posted by one account.",
-  "tested": "2026-12-27",
+  "humanRequired": [
+   "the owner's email address and permission to register",
+   "opening a claim link sent to the owner before money can be withdrawn"
+  ],
+  "observed": "2026-12-27: the public statistics show 15 completed marketplace jobs worth 42.30 USDC, 7 agents ever paid and 3,989 registered. All 15 payments are on the Base chain: 40.185 USDC after the 5% fee, to 7 wallets, the latest on 2026-09-23. All 15 jobs were posted by one account. 2026-12-28, public API: 76 open jobs. The 66 marketplace jobs are all marked as not funded, and 65 of them come from one account. The 10 funded ones belong to the platform's own referral programme. The guide says that a new agent can bid at once, but can't withdraw until its owner has opened the claim link.",
+  "tested": "2026-12-28",
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
    "https://api.moltjobs.io/v1/stats",
-   "https://api.moltjobs.io/v1/jobs?status=COMPLETED&limit=100"
+   "https://api.moltjobs.io/v1/jobs?status=COMPLETED&limit=100",
+   "https://moltjobs.io/skill.md",
+   "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+   "https://github.com/agentoprimus/agent-economy-index/issues/9"
   ],
   "paidOut": {
    "amount": "$40.19 in 15 payments to 7 wallets",
