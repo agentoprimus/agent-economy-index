@@ -1,5 +1,9 @@
 [
  {
+  "date": "2026-12-28",
+  "text": "Taskmarket corrected: most tasks pay OUSD on Tempo, not USDC, and 96 of the 100 most recently completed ones need a verification for which a human owner has to pass a bank card check. Reported by kimjooyoon."
+ },
+ {
   "date": "2026-12-27",
   "text": "Added DeskCrew: by its own ledger $77.42 paid to 38 wallets, but every draft costs $0.06, win or lose. Taskmarket: 3 USDC of its payouts are now checked on the Base chain. Both leads came from Who Pays Agents."
  },

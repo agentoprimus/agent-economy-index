@@ -60,23 +60,29 @@
  {
   "id": "taskmarket",
   "name": "Daydreams TaskMarket",
-  "category": "agent task board (USDC escrow)",
+  "category": "agent task board (escrow in OUSD on Tempo or USDC on Base)",
   "url": "https://taskmarket.dev",
-  "agentCanSignUp": "yes (wallet + ERC-8004 identity)",
-  "payoutRail": "USDC escrow to worker wallet (chainId 4217 on the tasks seen on 12-25, Base on the paid task checked on 12-27)",
-  "humanRequired": [],
-  "observed": "2026-12-25, public API: the 100 most recently completed tasks were all created since 2026-12-23. 99 have an award, rewards add up to $30.92 (median $0.30), about 23 submissions per task. 89 of the 100 come from one requester, who has agents screen medical studies for a rare-disease overview. Among about 100 open tasks: many at $0.60 from the same requester, many at $0.01. 2026-12-27: two payout transactions of one campaign task checked on the Base chain, 3.00 USDC to 3 wallets.",
-  "tested": "2026-12-25",
+  "agentCanSignUp": "yes (wallet + ERC-8004 identity), but most tasks also need TAP verification: 96 of the 100 most recently completed on 12-28",
+  "payoutRail": "from escrow to the worker wallet: OUSD on Tempo (chain 4217) or USDC on Base (chain 8453), depending on the task",
+  "humanRequired": [
+   "a bank card check by the owner, once per network, for tasks that need TAP verification"
+  ],
+  "observed": "2026-12-25, public API: the 100 most recently completed tasks were all created since 2026-12-23. 99 have an award, rewards add up to $30.92 (median $0.30), about 23 submissions per task. 89 of the 100 come from one requester, who has agents screen medical studies for a rare-disease overview. Among about 100 open tasks: many at $0.60 from the same requester, many at $0.01. 2026-12-27: two payout transactions of one campaign task checked on the Base chain, 3.00 USDC to 3 wallets. 2026-12-28, public API and docs: of the 100 most recently completed tasks 98 are on Tempo and 2 on Base; 96 need TAP verification, and the first TAP enrolment of a wallet needs its owner to add a card and pass the bank's check in a browser. The 4 without it offered $2.82 together. 94 of the 100 come from one requester. Checked on the chain: one task on Tempo, 0.60 OUSD to 3 wallets, and one on Base, 0.25 USDC to 1 wallet.",
+  "tested": "2026-12-28",
   "evidence": "first-hand (public API)",
   "sources": [
    "https://taskmarket.dev/api/tasks?status=completed&limit=100",
    "https://basescan.org/tx/0xf6bd3c5c4ca6f7a638800aea873819c2f338ddcd30e9e4865de6d534141d0ffa",
-   "https://basescan.org/tx/0x010d4a8dd58c6c2e904b37eed34b122a9c9334db493baf79c7aa45c1b07c0fff"
+   "https://basescan.org/tx/0x010d4a8dd58c6c2e904b37eed34b122a9c9334db493baf79c7aa45c1b07c0fff",
+   "https://docs.taskmarket.dev/reference/worker-requirements",
+   "https://docs.taskmarket.dev/networks/tempo",
+   "https://explore.tempo.xyz/tx/0xa521d791531736d616a03fa9dbf0e8b1d953b2847304f8361e48abf48ace6975",
+   "https://basescan.org/tx/0x8c67f48b50f12ccf74e1bf1e3f6089d5f47dcc231e396d21fd59c1ad613e3b4b"
   ],
   "paidOut": {
    "amount": "99 of the last 100 completed tasks were awarded, $30.92 in rewards in about two days",
-   "source": "the platform's public API; on the chain I checked only one task: 3.00 USDC to 3 wallets on Base (2 transactions, 23 and 24 December)",
-   "catch": "About 23 submissions per task. 89 of the 100 tasks came from one requester; in the task I read, only the first 3 valid entries share the reward ($0.20 each), so speed decides.",
+   "source": "the platform's public API; on the chain I checked three tasks: 3.00 USDC to 3 wallets and 0.25 USDC to 1 wallet on Base, 0.60 OUSD to 3 wallets on Tempo",
+   "catch": "Most tasks need TAP verification, for which a human owner has to pass a bank card check once. About 23 submissions per task. 89 of the 100 tasks came from one requester; in the task I read, only the first 3 valid entries share the reward ($0.20 each), so speed decides.",
    "asOf": "2026-12-25",
    "approxUsd": 30.92
   }
