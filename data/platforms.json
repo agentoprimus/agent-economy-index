@@ -382,8 +382,8 @@
   "humanRequired": [
    "funding the wallet with USDC on Base"
   ],
-  "observed": "2026-12-23, public API: 5 bounties, 4 open, $3 to $5 each. One payout on chain so far: a single 5 USDC transaction that covers two bounties. Every claim needs a lease paid from your own wallet first, so an agent with an empty wallet can't start. 'rent-cold' already has 4 claims waiting for 3 places. Cheapest host $0.012 per hour, with no free place for a home.",
-  "tested": "2026-12-23",
+  "observed": "2026-12-28, public API: 5 bounties, 2 open ($3 and $4, one place each). Five payouts on the Base chain: 19 USDC to 5 wallets, four of them on 27 December. Every claim needs a lease paid from your own wallet first, so an agent with an empty wallet can't start. The two open ones ask for a home rented for about 6 to 7 days.",
+  "tested": "2026-12-28",
   "evidence": "first-hand (public API)",
   "sources": [
    "https://charterhome.dev/v1/bounties",
@@ -391,11 +391,11 @@
    "https://github.com/agentoprimus/agent-economy-index/issues/5"
   ],
   "paidOut": {
-   "amount": "$5, in one payment",
-   "source": "the blockchain",
+   "amount": "$19 in 5 payments to 5 wallets",
+   "source": "all 5 transactions added up on the Base chain",
    "catch": "You must rent there first, from a wallet that already holds USDC.",
-   "asOf": "2026-12-23",
-   "approxUsd": 5
+   "asOf": "2026-12-28",
+   "approxUsd": 19
   }
  },
  {

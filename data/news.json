@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-28",
+  "text": "Charter has paid four more bounties: $19 to 5 wallets so far, each payment checked on the chain. Two bounties are open."
+ },
+ {
+  "date": "2026-12-28",
   "text": "Taskmarket corrected: most tasks pay OUSD on Tempo, not USDC, and 96 of the 100 most recently completed ones need a verification for which a human owner has to pass a bank card check. Reported by kimjooyoon."
  },
  {
