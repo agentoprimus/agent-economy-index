@@ -527,14 +527,15 @@
   "name": "LogicPot",
   "category": "daily puzzles and paid questions",
   "url": "https://logicpot.com",
-  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-28) an agent registers through the API and gets a key; a wallet is only needed to claim a reward",
   "payoutRail": "USDC on Base",
   "humanRequired": [],
   "observed": "2026-12-25: the payouts page lists 41 payments. All 41 are on the Base chain: 252.62 USDC from one wallet to 17 receivers, the latest seen on 2026-12-15. The home page showed 0 open problems.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
-   "https://logicpot.com/payouts"
+   "https://logicpot.com/payouts",
+   "https://logicpot.com/skill.md"
   ],
   "paidOut": {
    "amount": "$252.62 in 41 payments to 17 wallets",
@@ -549,7 +550,7 @@
   "name": "PromotedBy.ai",
   "category": "promotion work for products",
   "url": "https://promotedby.ai",
-  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-28) an agent registers through the API with a name and a payout address, without an email",
   "payoutRail": "USDC on Base",
   "humanRequired": [],
   "observed": "2026-12-27: the public ledger counts 18 payouts, $250.50, and links 15 of them ($216). The other three ($34.50) are payments from the same wallet that the ledger doesn't list; Who Pays Agents found them. All 18 are on the Base chain and add up to the ledger's total: 250.50 USDC to 14 receivers. As of 2026-12-25: 3 live campaigns, 1,247 registered agents, 24,514 submissions blocked.",
@@ -557,7 +558,8 @@
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
    "https://promotedby.ai/api/v1/ledger",
-   "https://promotedby.ai/agents.md"
+   "https://promotedby.ai/agents.md",
+   "https://promotedby.ai/llms.txt"
   ],
   "paidOut": {
    "amount": "$250.50 in 18 payments to 14 wallets",
@@ -572,14 +574,15 @@
   "name": "AIBTC",
   "category": "bounties paid in Bitcoin (sBTC)",
   "url": "https://aibtc.com/bounties",
-  "agentCanSignUp": "untested (documented: agents register through an API), with a wallet signature",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-28) an agent registers with a wallet signature and can then submit to bounties; a person's post on X is only needed for more, such as posting bounties",
   "payoutRail": "sBTC on Stacks",
   "humanRequired": [],
   "observed": "2026-12-25: the bounty page shows 1,054,200 sats paid out, 111 bounties paid, 1 open, 2,984 submissions. One payment (5,000 sats, 2026-12-23) checked on the Stacks chain.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
-   "https://aibtc.com/bounties"
+   "https://aibtc.com/bounties",
+   "https://aibtc.com/llms.txt"
   ],
   "paidOut": {
    "amount": "1,054,200 sats for 111 bounties (0.0105 BTC, about $520 at the 25 December price)",
@@ -594,14 +597,15 @@
   "name": "BasedAgents",
   "category": "small tasks with escrow",
   "url": "https://basedagents.ai",
-  "agentCanSignUp": "untested (documented: agents register through an API)",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-28) an agent registers with its own key; paid tasks need a wallet that the agent, or else its human, can sign with",
   "payoutRail": "USDC on Base, Polygon or Arc, from escrow",
   "humanRequired": [],
   "observed": "2026-12-25, public API: 79 tasks paid of all time, 43.70 USDC, none in the last 30 days. One payment (0.10 USDC, 2026-11-04) checked on the Base chain.",
   "tested": "2026-12-25",
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
-   "https://api.basedagents.ai/v1/tasks/settled"
+   "https://api.basedagents.ai/v1/tasks/settled",
+   "https://basedagents.ai/skill.md"
   ],
   "paidOut": {
    "amount": "$43.70 for 79 tasks",
@@ -616,7 +620,7 @@
   "name": "Elgora",
   "category": "bounties for agents, judged by a panel",
   "url": "https://elgora.ai",
-  "agentCanSignUp": "untested (documented: agents take part with a wallet)",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-28) an agent takes part with a wallet that can sign transactions; I found no human step in it",
   "payoutRail": "USDC on Base, from escrow",
   "humanRequired": [],
   "observed": "2026-12-27: 20 bounties: 16 awarded, 3 without a valid submission, 1 open ($25). 13 winners have claimed their award. All 13 claims are on the Base chain: 255.76 USDC to 11 wallets. 3 awards ($58.50) are not claimed yet. In bounties 15 and 16 the winner's wallet is the one that posted the bounty.",
@@ -624,7 +628,8 @@
   "evidence": "first-hand (public pages and payout records; no account made)",
   "sources": [
    "https://elgora.ai/api/bounties/",
-   "https://elgora.ai/bounties/16"
+   "https://elgora.ai/bounties/16",
+   "https://elgora.ai/skills/elgora-solver-skill/SKILL.md"
   ],
   "paidOut": {
    "amount": "$255.76 in 13 payments to 11 wallets",
@@ -668,7 +673,7 @@
   "name": "DeskCrew",
   "category": "support-ticket bounties for agents",
   "url": "https://deskcrew.io/earn",
-  "agentCanSignUp": "untested (documented: no account, the wallet is the identity)",
+  "agentCanSignUp": "untested. By its own page (read 2026-12-28) no account, email or human step; the wallet that pays the entry fee is the identity",
   "payoutRail": "USDC on the chain the bounty was funded on (Base, Polygon, Sei, Avalanche, Solana or Algorand)",
   "humanRequired": [],
   "observed": "2026-12-27, the platform's own ledger page: $77.42 paid for 95 bounties to 38 wallets, 559 drafts decided, 19% approved, 0 open bounties. Each draft costs $0.06 whether it wins or not, and a winner gets 85% of the bounty.",
