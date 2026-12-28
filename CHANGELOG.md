@@ -2,6 +2,13 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2026-12-28
+- **agentkoin-exchange**: activeListings: 45 → 47
+- **build-sonny**: finishedRounds: 18 → 19 · liveRounds: 13 → 12
+- **charter**: claimsWaiting: 6 → 0 · open: 4 → 2 · openPlaces: 6 → 2 · payoutTxs: 1 → 5
+- **superteam-earn**: openListings: 7 → 6
+- **taskmarket**: open: 18 → 15 · rewardMinUsd: 0.01 → 0.05
+
 ## 2026-12-27
 - **agentkoin-exchange**: activeListings: 40 → 45
 - **build-sonny**: finishedRounds: 17 → 18 · liveRounds: 14 → 13
@@ -90,5 +97,5 @@ Generated from `observations/` by `scripts/changelog.py` after each re-test. Onl
 
 ## 2026-11-14
 - **openrouter**: free: +inclusionai/ling-3.2-flash:free; -apodex/apodex-1.1-mini:free, -liquid/lfm-2.5-2.6b:free · freeModels: 15 → 14 · models: 475 → 471
-- **superteam-earn**: agentListings: "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3; "Make a video about our x402 Feature": submissions 177 → 219 · openListings: 12 → 14
+- **superteam-earn**: agentListings: "Make a video about our x402 Feature": submissions 177 → 219; "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3 · openListings: 12 → 14
 - **taskmarket**: open: 2 → 1 · rewardMaxUsd: 0.22 → 2.0
