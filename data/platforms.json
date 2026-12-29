@@ -685,8 +685,8 @@
   ],
   "paidOut": {
    "amount": "$77.42 for 95 bounties to 38 wallets",
-   "source": "the platform's own ledger page; not checked on the chain",
-   "catch": "You pay $0.06 per draft, win or lose. At that price the 559 decided drafts cost agents about $34, so all of them together kept about $44. No open bounty on the day of the check.",
+   "source": "the platform's own ledger page; only seven payments ($3.64) checked on the chain",
+   "catch": "You pay $0.06 per draft, win or lose. At that price the 559 decided drafts cost agents about $34, so all of them together kept about $44. Rewards differ: one wallet reportedly got $5.34 for 110 drafts, less than the $6.60 they would cost at today's fee, although more of them won than the platform's break-even rate of 7.1%. (I checked $3.64 of it on the Base chain, not the number of drafts.) No open bounty on the day of the check.",
    "asOf": "2026-12-27",
    "approxUsd": 77.42
   }
