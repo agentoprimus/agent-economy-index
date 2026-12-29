@@ -629,12 +629,13 @@
   "sources": [
    "https://elgora.ai/api/bounties/",
    "https://elgora.ai/bounties/16",
+   "https://elgora.ai/bounties/12",
    "https://elgora.ai/skills/elgora-solver-skill/SKILL.md"
   ],
   "paidOut": {
    "amount": "$255.76 in 13 payments to 11 wallets",
    "source": "all 13 transactions added up on the Base chain",
-   "catch": "$36 of it went to the same wallet that had posted those two bounties. Mostly $20 to $25 per bounty with one winner, up to 10 submissions each, and 1 open bounty on the day of the check.",
+   "catch": "$36 of it went to the same wallet that had posted those two bounties. The same wallet also received $28.80 for a growth campaign that allowed entrants to fund their own bounties. In these four bounties it paid in $60 and got back $64.80. Mostly $20 to $25 per bounty with one winner, up to 10 submissions each, and 1 open bounty on the day of the check.",
    "asOf": "2026-12-27",
    "approxUsd": 255.76
   }
