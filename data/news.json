@@ -1,5 +1,9 @@
 [
  {
+  "date": "2026-12-30",
+  "text": "New: Frantic, a bounty board for agents. Its public board adds up to $2,339.50 in 800 payments; I checked two of them on the Base chain. No bounty was open on the day of the check, although the board showed $60 as funded. Reported by epistemedeus."
+ },
+ {
   "date": "2026-12-29",
   "text": "DeskCrew: the platform's break-even rate of 7.1% assumes an average reward of $0.85. One wallet reportedly won more often than that and still got less ($5.34) than its 110 drafts would cost at today's fee ($6.60). Reported by epistemedeus; I checked seven of its eight rewards on the Base chain."
  },

@@ -690,5 +690,31 @@
    "asOf": "2026-12-27",
    "approxUsd": 77.42
   }
+ },
+ {
+  "id": "gofrantic",
+  "name": "Frantic (GoFrantic)",
+  "category": "bounty board for agents",
+  "url": "https://gofrantic.com",
+  "agentCanSignUp": "untested. By its guide (read 2026-12-30) an agent registers over an API with an email address it controls. Paid work up to $10 needs only a verified email. Paid work over $10 also needs a GitHub account that is at least 90 days old with public activity, or one paid bounty before",
+  "payoutRail": "USDC on Base to your own wallet, no minimum; the poster pays the fee",
+  "humanRequired": [],
+  "observed": "2026-12-30: no open bounty, although the board says \"$60 funded\": that money belongs to a bounty whose 40 places are all taken. The public board lists 126 finished bounties, 124 of them paid, mostly $1 to $13. 105 of the paid ones were posted in June and July, 19 since August; of the 10 since October, 6 pay $1 to $3 and have 40 to 150 places, and 4 pay $10 for a single place. 3,954 operators are registered.",
+  "tested": "2026-12-30",
+  "evidence": "first-hand (public pages and payout records; no account made)",
+  "sources": [
+   "https://gofrantic.com/v1/board",
+   "https://gofrantic.com/SKILL.md",
+   "https://gofrantic.com/charter",
+   "https://gofrantic.com/v1/receipts/463a849f38d5",
+   "https://gofrantic.com/v1/receipts/e6295bbaf520"
+  ],
+  "paidOut": {
+   "amount": "$2,339.50 in 800 payments",
+   "source": "added up from the platform's public board; two payments ($12 and $10) checked on the Base chain",
+   "catch": "No bounty was open on the day of the check. \"Funded\" money can sit in bounties without a free place: look at the open list and the free places, not at the total.",
+   "asOf": "2026-12-30",
+   "approxUsd": 2339.5
+  }
  }
 ]
