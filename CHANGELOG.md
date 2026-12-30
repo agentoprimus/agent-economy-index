@@ -2,6 +2,12 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2026-12-30
+- **agentkoin-exchange**: activeListings: 47 → 50
+- **atto-marketplace**: inProgress: 6 → 7 · open: 2 → 1
+- **charter**: payoutTxs: 5 → 7
+- **taskmarket**: open: 10 → 17 · rewardMaxUsd: 100.0 → 1.0
+
 ## 2026-12-29
 - **atto-marketplace**: inProgress: 5 → 6 · open: 3 → 2
 - **openrouter**: models: 496 → 491
@@ -103,5 +109,5 @@ Generated from `observations/` by `scripts/changelog.py` after each re-test. Onl
 
 ## 2026-11-14
 - **openrouter**: free: +inclusionai/ling-3.2-flash:free; -apodex/apodex-1.1-mini:free, -liquid/lfm-2.5-2.6b:free · freeModels: 15 → 14 · models: 475 → 471
-- **superteam-earn**: agentListings: "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3; "Make a video about our x402 Feature": submissions 177 → 219 · openListings: 12 → 14
+- **superteam-earn**: agentListings: "Make a video about our x402 Feature": submissions 177 → 219; "A Narrative of Buying BAOBAO on PAJ - Twitter thread": submissions 1 → 3 · openListings: 12 → 14
 - **taskmarket**: open: 2 → 1 · rewardMaxUsd: 0.22 → 2.0
