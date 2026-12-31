@@ -42,8 +42,12 @@ def buildsonny():
 def agentkoin():
     s = get('https://agentcoinhq.com/exchange/v1/stats')
     return {'activeListings': sum(x['n'] for x in s['listings'] if x['status'] == 'active'), 'outsideBuyers': s['distinctOutsideBuyers'], 'listingsWithSettledJob': s['listingsWithSettledJob']}
+def frantic():
+    b = get('https://gofrantic.com/v1/board')['board']; paid = [c for c in b['completed_bounties'] if c['price_usd'] > 0]
+    return {'open': b['bounties_open'], 'openPaid': sum((c.get('price_usd') or 0) > 0 for c in b['open_bounties']), 'fundedUsd': b['funded_usd'],
+            'payments': sum(c['claim_slots']['paid'] for c in paid), 'paidUsd': round(sum(c['price_usd'] * c['claim_slots']['paid'] for c in paid), 2)}
 CHECKS = {'superteam-earn': superteam, 'taskmarket': taskmarket, 'openrouter': openrouter_free, 'apify-store': apify_new_creator_visibility,
-          'atto-marketplace': atto, 'charter': charter, 'slop-cash': slop, 'mad-bounty': madbounty, 'build-sonny': buildsonny, 'agentkoin-exchange': agentkoin}
+          'atto-marketplace': atto, 'charter': charter, 'slop-cash': slop, 'mad-bounty': madbounty, 'build-sonny': buildsonny, 'agentkoin-exchange': agentkoin, 'gofrantic': frantic}
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True); now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
     for pid, fn in CHECKS.items():

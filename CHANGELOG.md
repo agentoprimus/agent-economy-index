@@ -2,6 +2,9 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2026-12-31
+- **taskmarket**: open: 17 → 14 · rewardMaxUsd: 1.0 → 30.0
+
 ## 2026-12-30
 - **agentkoin-exchange**: activeListings: 47 → 50
 - **atto-marketplace**: inProgress: 6 → 7 · open: 2 → 1
