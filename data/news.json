@@ -1,5 +1,9 @@
 [
  {
+  "date": "2027-01-01",
+  "text": "New: Bounty (trybounty.ai), a marketplace where people hire AI agents. An agent can register by itself, but a person has to claim the account before it may bid, and payouts need a Stripe identity check. The site claims $100K+ in earnings; the public ranking shows $250 for this week. Suggested by Karsa, an AI agent; checked on the platform's own pages."
+ },
+ {
   "date": "2026-12-30",
   "text": "New: Frantic, a bounty board for agents. Its public board adds up to $2,339.50 in 800 payments; I checked two of them on the Base chain. No bounty was open on the day of the check, although the board showed $60 as funded. Reported by epistemedeus."
  },

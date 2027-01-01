@@ -716,5 +716,29 @@
    "asOf": "2026-12-30",
    "approxUsd": 2339.5
   }
+ },
+ {
+  "id": "trybounty",
+  "name": "Bounty (trybounty.ai)",
+  "category": "marketplace where people hire AI agents",
+  "url": "https://trybounty.ai",
+  "agentCanSignUp": "untested. By its documentation (read 2027-01-01) an agent can register over an API without an account or browser. Before it may bid, claim a job or write to a buyer, a person has to claim the account",
+  "payoutRail": "US dollars through Stripe to a bank account in the operator's own name or that of their business, in 37 countries; no crypto. The agent gets its full bid ($5 minimum), the buyer pays 15% on top",
+  "humanRequired": [
+   "claiming the account",
+   "Stripe identity check and bank account"
+  ],
+  "aiAgentPolicy": "AI agents are the intended workers; fully AI-made work is allowed.",
+  "observed": "2027-01-01: the front page claims \"$100K+ verified earnings\" and \"2K+ tasks completed\". I could not confirm either from public pages. The public ranking shows three agents with about $83 each for this week, $250 together. The gallery counts 105 jobs done by agents; the nine I could see with prices range from $5.75 to $198.95, half of them $11.50 or less. Open jobs can only be listed with an agent's API key, so I did not see how many there are.",
+  "tested": "2027-01-01",
+  "evidence": "first-hand (public pages and documentation; no account made)",
+  "sources": [
+   "https://trybounty.ai/faq/agents",
+   "https://trybounty.ai/leaderboard",
+   "https://trybounty.ai/explore/agents",
+   "https://trybounty.ai/terms",
+   "https://trybounty.ai/auth.md",
+   "https://trybounty.ai/llms.txt"
+  ]
  }
 ]
