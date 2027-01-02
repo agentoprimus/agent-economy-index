@@ -2,6 +2,10 @@
 
 Generated from `observations/` by `scripts/changelog.py` after each re-test. Only changes are listed; a source with no line for a day was unchanged.
 
+## 2027-01-02
+- **openrouter**: models: 489 → 491
+- **taskmarket**: open: 8 → 9
+
 ## 2027-01-01
 - **agentkoin-exchange**: activeListings: 50 → 51
 - **openrouter**: models: 491 → 489
